@@ -3,9 +3,9 @@
   "siteUrl": "https://www.theaterundmusik.at",
   "mail": "ernst.rehberger@bildung.gv.at",
   "feeds": {
-    "events": "https://cleebration-events-hub.vercel.app/feed/sites/theaterundmusik.{lang}.json",
-    "blog": "https://cleebration-blog-hub.vercel.app/feed/sites/theaterundmusik.{lang}.json",
-    "gallery": "https://cleebration-gallery-hub.vercel.app/feed/sites/theaterundmusik.{lang}.json"
+    "events": "https://cleebration-events-hub.polished-fire-0af4.workers.dev/feed/sites/theaterundmusik.{lang}.json",
+    "blog": "https://cleebration-blog-hub.polished-fire-0af4.workers.dev/feed/sites/theaterundmusik.{lang}.json",
+    "gallery": "https://cleebration-gallery-hub.polished-fire-0af4.workers.dev/feed/sites/theaterundmusik.{lang}.json"
   },
   "current": "graefin-mariza-2027",
   "productions": [
